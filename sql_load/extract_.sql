@@ -3,5 +3,9 @@ SELECT
     EXTRACT(MONTH FROM job_posted_date) AS Month
 FROM
     job_postings_fact
-
-LIMIT 5
+WHERE
+    job_title_short = 'Data Scientist'
+GROUP BY 
+    Month
+ORDER BY 
+    job_Count DESC
