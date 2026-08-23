@@ -11,4 +11,3 @@ job_posting.job_postings_count
 FROM company_dim
 LEFT JOIN job_posting ON job_posting.company_id = company_dim.company_id
 
-
